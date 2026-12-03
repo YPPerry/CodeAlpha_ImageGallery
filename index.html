@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0D12" />
+    <meta
+      name="description"
+      content="ALPHA PICTURES — a premium photography discovery platform."
+    />
+    <title>ALPHA PICTURES — Beyond Images. Into Stories.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&family=Space+Grotesk:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="ALPHA PICTURES home">
+          <span class="monogram">AP</span>
+          <span class="brand-name">ALPHA<br />PICTURES</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a class="active" href="#discover">Discover</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#categories">Categories</a>
+          <a href="#collections">Collections</a>
+          <a href="#featured">Featured</a>
+          <a href="#photographers">Photographers</a>
+        </div>
+        <div class="nav-actions">
+          <button
+            class="icon-button"
+            id="searchToggle"
+            type="button"
+            aria-label="Open search"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m16 16 4 4"></path>
+            </svg>
+          </button>
+          <button
+            class="icon-button"
+            id="favoritesToggle"
+            type="button"
+            aria-label="View favorites"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"
+              ></path>
+            </svg>
+          </button>
+          <button
+            class="icon-button"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle theme"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="3.5"></circle>
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              ></path>
+            </svg>
+          </button>
+          <button
+            class="icon-button menu-button"
+            id="menuToggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Curated visual stories</p>
+          <h1>Beyond Images.<br /><em>Into Stories.</em></h1>
+          <p class="hero-lede">
+            Discover extraordinary photography, explore creative perspectives,
+            and experience the world through a curated collection of visual
+            stories.
+          </p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#gallery"
+              >Explore Gallery <span>↗</span></a
+            >
+            <a class="button button-ghost" href="#collections"
+              >Discover Collections</a
+            >
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong id="photoCount">72</strong><span>Photographs</span>
+            </div>
+            <div><strong>20</strong><span>Collections</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap">
+            <img
+              id="heroImage"
+              src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=88"
+              alt="Misty mountain landscape at golden hour"
+            />
+          </div>
+          <div class="floating-card">
+            <span class="floating-index">AP / 001</span>
+            <div>
+              <small>Featured story</small>
+              <strong>Between Earth & Sky</strong>
+            </div>
+            <button
+              class="round-button"
+              id="heroView"
+              type="button"
+              aria-label="View featured image"
+            >
+              ↗
+            </button>
+          </div>
+          <div class="photographer-chip">
+            <div class="avatar">N<span>S</span></div>
+            <div>
+              <small>Featured photographer</small
+              ><strong>Neutral Stock Studio</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="category-strip"
+        id="categories"
+        aria-label="Photography categories"
+      >
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Browse by perspective</p>
+            <h2>Explore Categories</h2>
+          </div>
+          <div class="strip-controls">
+            <button
+              id="categoryPrev"
+              type="button"
+              aria-label="Previous categories"
+            >
+              ←</button
+            ><button
+              id="categoryNext"
+              type="button"
+              aria-label="Next categories"
+            >
+              →
+            </button>
+          </div>
+        </div>
+        <div class="category-row" id="categoryRow"></div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Curated selection</p>
+            <h2>The Visual Archive</h2>
+          </div>
+          <p class="result-count" id="resultCount">72 photographs</p>
+        </div>
+
+        <div class="gallery-toolbar reveal">
+          <button class="filter-button" id="filterButton" type="button">
+            <span>≡</span> Filters
+          </button>
+          <div class="toolbar-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m16 16 4 4"></path>
+            </svg>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search title, photographer, place..."
+              autocomplete="off"
+              aria-label="Search photographs"
+            />
+          </div>
+          <select id="sortSelect" aria-label="Sort photographs">
+            <option value="featured">Featured first</option>
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="az">A–Z</option>
+            <option value="za">Z–A</option>
+            <option value="random">Random discovery</option>
+          </select>
+          <div class="view-actions">
+            <button
+              class="view-button active"
+              data-view="masonry"
+              type="button"
+              aria-label="Masonry view"
+            >
+              ▦
+            </button>
+            <button
+              class="view-button"
+              data-view="grid"
+              type="button"
+              aria-label="Grid view"
+            >
+              ▦
+            </button>
+          </div>
+        </div>
+
+        <div class="filter-panel" id="filterPanel">
+          <div class="filter-group">
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="orientationFilter">Orientation</label>
+            <select id="orientationFilter">
+              <option value="">All orientations</option>
+              <option value="portrait">Portrait</option>
+              <option value="landscape">Landscape</option>
+              <option value="square">Square</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="collectionFilter">Collection</label>
+            <select id="collectionFilter">
+              <option value="">All collections</option>
+            </select>
+          </div>
+          <label class="toggle-filter"
+            ><input id="featuredFilter" type="checkbox" /> Featured only</label
+          >
+          <button class="clear-button" id="clearFilters" type="button">
+            Clear filters
+          </button>
+        </div>
+
+        <div
+          class="gallery-grid masonry"
+          id="galleryGrid"
+          aria-live="polite"
+        ></div>
+        <div class="empty-state" id="emptyState">
+          <span>∅</span>
+          <h3>No photographs found</h3>
+          <p>Try adjusting your search or filters.</p>
+          <button class="button button-ghost" id="emptyClear" type="button">
+            Reset archive
+          </button>
+        </div>
+      </section>
+
+      <section class="collections-section" id="collections">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Editor’s selection</p>
+            <h2>Curated Collections</h2>
+          </div>
+          <button class="text-button" id="viewAllCollections" type="button">
+            View all collections ↗
+          </button>
+        </div>
+        <div class="collection-shelf" id="collectionShelf"></div>
+      </section>
+
+      <section class="featured-section" id="featured">
+        <div class="featured-editorial reveal">
+          <img
+            id="featuredImage"
+            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=88"
+            alt="Golden field beneath dramatic clouds"
+          />
+          <div class="featured-overlay">
+            <p class="eyebrow">Image of the day</p>
+            <h2>When Light<br /><em>Becomes Memory</em></h2>
+            <button class="button button-glass" id="featuredView" type="button">
+              View photograph ↗
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="photographers-section" id="photographers">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Behind the lens</p>
+            <h2>Featured Photographers</h2>
+          </div>
+        </div>
+        <div class="photographer-grid" id="photographerGrid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="#top"
+          ><span class="monogram">AP</span
+          ><span class="brand-name">ALPHA<br />PICTURES</span></a
+        >
+        <p>Beyond Images. Into Stories.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <strong>Explore</strong><a href="#gallery">Gallery</a
+          ><a href="#collections">Collections</a
+          ><a href="#featured">Featured</a>
+        </div>
+        <div>
+          <strong>Discover</strong><a href="#photographers">Photographers</a
+          ><a href="#categories">Categories</a
+          ><button id="footerFavorites" type="button">Favorites</button>
+        </div>
+        <div>
+          <strong>Social</strong
+          ><a href="#" aria-label="Instagram">Instagram ↗</a
+          ><a href="#" aria-label="Pinterest">Pinterest ↗</a
+          ><a href="#" aria-label="Behance">Behance ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ALPHA PICTURES</span
+        ><button id="backToTop" type="button">Back to top ↑</button>
+      </div>
+    </footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Full-screen image viewer"
+      hidden
+    >
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        type="button"
+        aria-label="Close viewer"
+      >
+        ×
+      </button>
+      <button
+        class="lightbox-nav lightbox-prev"
+        id="lightboxPrev"
+        type="button"
+        aria-label="Previous image"
+      >
+        ←
+      </button>
+      <div class="lightbox-stage">
+        <img id="lightboxImage" src="" alt="" />
+        <div class="lightbox-caption">
+          <span id="lightboxIndex"></span>
+          <div>
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxMeta"></p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="lightbox-nav lightbox-next"
+        id="lightboxNext"
+        type="button"
+        aria-label="Next image"
+      >
+        →
+      </button>
+      <div class="lightbox-tools">
+        <button id="lightboxFavorite" type="button" aria-label="Favorite image">
+          ♡
+        </button>
+        <button id="lightboxShare" type="button" aria-label="Share image">
+          ↗
+        </button>
+        <button id="lightboxPlay" type="button" aria-label="Start slideshow">
+          ▶
+        </button>
+        <select id="slideshowSpeed" aria-label="Slideshow speed">
+          <option value="3000">3 sec</option>
+          <option value="5000">5 sec</option>
+          <option value="8000">8 sec</option>
+        </select>
+      </div>
+    </div>
+
+    <div
+      class="detail-modal"
+      id="detailModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Image details"
+      hidden
+    >
+      <button
+        class="detail-close"
+        id="detailClose"
+        type="button"
+        aria-label="Close details"
+      >
+        ×
+      </button>
+      <div class="detail-layout">
+        <div class="detail-image"><img id="detailImage" src="" alt="" /></div>
+        <aside class="detail-info">
+          <p class="eyebrow" id="detailCategory"></p>
+          <h2 id="detailTitle"></h2>
+          <p id="detailDescription"></p>
+          <dl id="detailMeta"></dl>
+          <div class="detail-actions">
+            <button
+              class="button button-primary"
+              id="detailFavorite"
+              type="button"
+            >
+              ♡ Add to favorites</button
+            ><button class="button button-ghost" id="detailShare" type="button">
+              Share ↗
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div
+      class="collection-modal"
+      id="collectionModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Collection details"
+      hidden
+    >
+      <button
+        class="detail-close"
+        id="collectionClose"
+        type="button"
+        aria-label="Close collection"
+      >
+        ×
+      </button>
+      <div class="collection-modal-inner">
+        <div class="collection-modal-head">
+          <p class="eyebrow" id="collectionModalCategory"></p>
+          <h2 id="collectionModalTitle"></h2>
+          <p id="collectionModalDescription"></p>
+        </div>
+        <div class="gallery-grid masonry" id="collectionGallery"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
